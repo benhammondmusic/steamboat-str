@@ -2,7 +2,7 @@
 
 Marketing site for a short term rental at 2525 Cattle Kate Circle, Steamboat Springs, CO.
 
-Built with Next.js (App Router), TypeScript, and Tailwind v4. Deploys to Netlify.
+Live at https://first-tracks-4306.netlify.app. Built with Next.js (App Router), TypeScript, and Tailwind v4. Deploys to Netlify.
 
 ## Develop
 
@@ -17,18 +17,21 @@ npm run lint
 
 Two places, no component edits needed.
 
-**Listing facts** live in `src/data/property.ts`, sourced from the iTrip listing and
-the MLS record for unit 4306. Anything still set to `TODO` renders as a loud amber
+**Listing facts** live in `src/data/property.ts`, originally sourced from the iTrip
+listing (management has since moved to Guesty) and the MLS record for unit 4306. Anything still set to `TODO` renders as a loud amber
 badge on the page, so unfilled fields are obvious in review rather than silently
 shipping as blanks. Still open:
 
-- Nothing. Direct booking (Guesty), Airbnb, and Vrbo are all wired up.
+- Nothing in the data. Direct booking (Guesty), Airbnb, and Vrbo are all wired up.
+- Our own winter photos of the condo. The winter block currently uses generic
+  Steamboat stock.
 
 Drive times are approximate. The Steamboat area copy (skiable acreage, summer
 activities) is general knowledge rather than listing fact, so give it a read before
 launch.
 
-**Photos** live in `public/images` and come from the iTrip listing:
+**Photos** live in `public/images` and come from the old iTrip listing, whose image CDN
+still served them as of December 2026:
 
 ```bash
 ./scripts/fetch-listing-photos.sh
