@@ -8,8 +8,11 @@ export function StructuredData() {
     "@type": "LodgingBusiness",
     name: property.name,
     description: property.tagline,
-    url: property.booking.direct,
-    image: [heroImage.src, ...gallery.slice(0, 5).map((image) => image.src)],
+    url: property.siteUrl,
+    sameAs: [property.booking.direct, property.booking.airbnb, property.booking.vrbo],
+    image: [heroImage.src, ...gallery.slice(0, 5).map((image) => image.src)].map(
+      (src) => `${property.siteUrl}${src}`,
+    ),
     address: {
       "@type": "PostalAddress",
       streetAddress: `${address.street} ${address.unit}`,
