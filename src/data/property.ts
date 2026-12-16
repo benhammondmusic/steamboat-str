@@ -137,8 +137,8 @@ export const skiHighlights = [
     body: "Steamboat holds the trademark on the term. The snow here falls dry and light.",
   },
   {
-    title: "Six peaks, about 3,000 acres",
-    body: "Beginner greens come off the gondola, and there is tree skiing across the mountain.",
+    title: "Six peaks, about 3,700 acres",
+    body: "Beginner greens come off the gondola, there is tree skiing across the mountain, and the newer Mahogany Ridge and Fish Creek Canyon terrain adds expert lines.",
   },
   {
     title: "Two ski areas in town",
