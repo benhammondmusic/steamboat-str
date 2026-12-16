@@ -170,8 +170,10 @@ export const yearRound = [
   { text: "Live music on the big stage at the mountain base" },
 ] as const;
 
+/** Counts stay split because the channels do not pool their reviews. Direct includes the reviews ported over from iTrip. */
 export const reviews = {
   airbnb: { rating: "4.81", count: "31" },
+  direct: { count: "12" },
 } as const;
 
 /**
