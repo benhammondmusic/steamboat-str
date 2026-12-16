@@ -213,17 +213,20 @@ export const seasons = [
     window: "Late November through early April",
     picks: [
       {
-        text: "Ski Steamboat, with the neighborhood gondola across the street, plus limited night skiing on select evenings",
+        text: "Ski Steamboat, with the neighborhood gondola across the street, plus night skiing on Christie Peak on select evenings",
       },
       {
-        text: "Winter Carnival in February, when they close Lincoln Avenue for the street events, including skiers pulled along behind horses",
+        text: "Winter Carnival in early February, when they close Lincoln Avenue for the street events, including skiers pulled along behind horses",
         tag: "offbeat",
       },
       {
         text: "Snow tubing and skiing at Howelsen Hill, Colorado's oldest continuously operating ski area, with free skiing on Sundays",
         tag: "kids",
       },
-      { text: "Skating rink at the mountain base", tag: "kids" },
+      {
+        text: "Skeeter's Ice Rink at the mountain base, free if you bring your own skates",
+        tag: "kids",
+      },
       { text: "Snowshoe or nordic ski the trails up on Rabbit Ears Pass" },
     ],
   },
