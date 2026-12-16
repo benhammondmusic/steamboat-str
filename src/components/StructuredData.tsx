@@ -8,7 +8,7 @@ export function StructuredData() {
     "@type": "LodgingBusiness",
     name: property.name,
     description: property.tagline,
-    url: property.booking.itrip,
+    url: property.booking.direct,
     image: [heroImage.src, ...gallery.slice(0, 5).map((image) => image.src)],
     address: {
       "@type": "PostalAddress",

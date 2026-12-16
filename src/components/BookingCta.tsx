@@ -2,7 +2,7 @@ import { property } from "@/data/property";
 import { isTodo } from "./Todo";
 
 const channels = [
-  { key: "itrip", label: "Check dates and book" },
+  { key: "direct", label: "Check dates and book" },
   { key: "airbnb", label: "Book on Airbnb" },
   { key: "vrbo", label: "Book on Vrbo" },
 ] as const;

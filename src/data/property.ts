@@ -31,14 +31,13 @@ export const property = {
   /** Colorado STR permit. Required on advertising in most Routt County jurisdictions. */
   licenseNumber: "LCSTR20232545",
   booking: {
-    itrip:
-      "https://www.itrip.net/steamboat-springs-vacation-rental/first-tracks-4306-at-wildhorse-meadows",
+    direct: "https://ten568.guestybookings.com/en/properties/6a834a9f543e5200497931bc",
     airbnb: "https://www.airbnb.com/rooms/937781387600503303",
-    vrbo: TODO,
+    vrbo: "https://www.vrbo.com/9841652ha",
     email: "benjamin.hammond@gmail.com",
   },
   rates: {
-    note: "Rates and minimum stays change by season. Live availability and pricing are on iTrip.",
+    note: "Rates and minimum stays change by season. Live availability and pricing are on our booking site.",
   },
 } as const;
 
@@ -171,10 +170,8 @@ export const yearRound = [
   { text: "Live music on the big stage at the mountain base" },
 ] as const;
 
-/** Counts stay split because the two channels do not pool their reviews. */
 export const reviews = {
   airbnb: { rating: "4.81", count: "31" },
-  itrip: { count: "8" },
 } as const;
 
 /**

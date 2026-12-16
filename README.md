@@ -22,7 +22,7 @@ the MLS record for unit 4306. Anything still set to `TODO` renders as a loud amb
 badge on the page, so unfilled fields are obvious in review rather than silently
 shipping as blanks. Still open:
 
-- `booking.vrbo` (iTrip and Airbnb are wired up already)
+- Nothing. Direct booking (Guesty), Airbnb, and Vrbo are all wired up.
 
 Drive times are approximate. The Steamboat area copy (skiable acreage, summer
 activities) is general knowledge rather than listing fact, so give it a read before

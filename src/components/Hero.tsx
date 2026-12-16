@@ -51,7 +51,7 @@ export function Hero() {
             ★
           </span>{" "}
           <strong className="font-semibold">{reviews.airbnb.rating}</strong> out of 5 from{" "}
-          {reviews.airbnb.count} reviews on Airbnb, plus {reviews.itrip.count} on iTrip
+          {reviews.airbnb.count} reviews on Airbnb
         </p>
 
         <dl className="mt-10 flex flex-wrap gap-x-10 gap-y-4 text-sm">
