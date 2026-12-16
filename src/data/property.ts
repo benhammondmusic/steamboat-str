@@ -9,6 +9,7 @@ export const TODO = "TODO" as const;
 
 export const property = {
   name: "First Tracks 4306",
+  siteUrl: "https://first-tracks-4306.netlify.app",
   tagline: "Top-floor 2 bedroom at Wildhorse Meadows, Steamboat Springs",
   address: {
     street: "2525 Cattle Kate Circle",

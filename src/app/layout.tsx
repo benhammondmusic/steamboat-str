@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Fraunces } from "next/font/google";
-import { property } from "@/data/property";
+import { heroImage, property } from "@/data/property";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -18,6 +18,8 @@ const description =
   "Top-floor 2 bedroom condo at Wildhorse Meadows in Steamboat Springs. Seasonal gondola to the base across the street, year-round heated pool and three hot tubs, AC, and in-unit laundry. Sleeps 6.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(property.siteUrl),
+  alternates: { canonical: "/" },
   title,
   description,
   keywords: [
@@ -33,11 +35,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: property.name,
+    images: [{ url: heroImage.src, width: 2000, height: 1000, alt: heroImage.alt }],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
+    images: [heroImage.src],
   },
 };
 
